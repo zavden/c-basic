@@ -1,0 +1,13 @@
+Este es un archivo de prueba para el procesador de texto.
+Contiene varias lineas con distintas cantidades de palabras.
+Algunas lineas son mas largas que otras para probar el conteo.
+
+El objetivo es practicar:
+- Estructura de proyecto profesional
+- CMake para compilacion
+- Compilacion separada con headers
+- Scripts de automatizacion
+- Lectura de archivos con File I/O
+
+Este es el ultimo parrafo del archivo de prueba.
+Buena suerte con el ejercicio!

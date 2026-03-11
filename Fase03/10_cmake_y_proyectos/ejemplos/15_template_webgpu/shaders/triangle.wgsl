@@ -1,0 +1,31 @@
+// Shader WGSL: Triángulo con color por vértice
+
+struct VertexOutput {
+  @builtin(position) position: vec4f,
+  @location(0) color: vec3f,
+};
+
+@vertex
+fn vs_main(@builtin(vertex_index) idx: u32) -> VertexOutput {
+  var pos = array<vec2f, 3>(
+    vec2f( 0.0,  0.5),
+    vec2f(-0.5, -0.5),
+    vec2f( 0.5, -0.5),
+  );
+
+  var colors = array<vec3f, 3>(
+    vec3f(1.0, 0.0, 0.0),
+    vec3f(0.0, 1.0, 0.0),
+    vec3f(0.0, 0.0, 1.0),
+  );
+
+  var output: VertexOutput;
+  output.position = vec4f(pos[idx], 0.0, 1.0);
+  output.color = colors[idx];
+  return output;
+}
+
+@fragment
+fn fs_main(@location(0) color: vec3f) -> @location(0) vec4f {
+  return vec4f(color, 1.0);
+}

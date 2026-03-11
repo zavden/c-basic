@@ -1,0 +1,39 @@
+# .gitignore para proyectos C con CMake
+# ============================================
+# Renombrar este archivo a .gitignore en tu proyecto.
+
+# === Build (generado por CMake) ===
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# === Archivos compilados ===
+*.o
+*.d
+*.out
+*.a
+*.so
+*.dylib
+
+# === Ejecutables (Linux no tiene extensión) ===
+# Agregar los nombres específicos de tus ejecutables:
+# mi_programa
+
+# === Editor / IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+tags
+TAGS
+
+# === Sistema operativo ===
+.DS_Store
+Thumbs.db
+
+# === Archivos temporales ===
+*.tmp
+*.log

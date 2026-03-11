@@ -1,0 +1,395 @@
+# ==========================================
+# GITIGNORE PARA PROYECTO C/C++ EDUCATIVO
+# ==========================================
+
+# ==========================================
+# ARCHIVOS COMPILADOS - OBJETOS Y BINARIOS
+# ==========================================
+
+# Objetos compilados
+*.o
+*.obj
+*.elf
+
+# Binarios ejecutables
+*.exe
+*.out
+*.app
+*.i
+*.s
+*.ko
+*.elf
+*.so
+*.so.*
+*.dylib
+*.dll
+*.a
+*.la
+*.lo
+
+# ==========================================
+# DEPENDENCIAS Y BIBLIOTECAS
+# ==========================================
+
+# Bibliotecas estáticas y dinámicas
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Archivos de dependencias
+*.d
+*.depend
+*.mk
+
+# ==========================================
+# ARCHIVOS DE DEPURACIÓN Y PERFILERÍA
+# ==========================================
+
+# GDB
+*.gdb
+*.gdb_history
+.gdb_history
+
+# Valgrind
+*.log
+valgrind-out.txt
+vgcore.*
+callgrind.*
+cachegrind.*
+
+# Perf (Linux profiler)
+perf.data
+perf.data.*
+
+# Core dumps
+*.core
+*.stackdump
+core
+core.*
+vgcore.*
+
+# ==========================================
+# ARCHIVOS DE DEPURACIÓN DE IDE
+# ==========================================
+
+# VS Code
+.vscode/
+*.code-workspace
+.vscode-test/
+
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+.vs/
+
+# CLion / JetBrains
+.idea/
+*.iml
+*.iws
+out/
+
+# Eclipse
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+
+# Xcode
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+
+# ==========================================
+# ARCHIVOS DE CONSTRUCCIÓN (BUILD)
+# ==========================================
+
+# Make
+Makefile.bak
+makefile.bak
+*.mk.bak
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+build/
+cmake-build-*/
+
+# Autotools
+Makefile.in
+/aclocal.m4
+/autom4te.cache/
+/compile
+/config.guess
+/config.h.in
+/config.log
+/config.status
+/config.sub
+/configure
+/configure.scan
+/depcomp
+/install-sh
+/missing
+/stamp-h1
+.deps/
+.dirstamp
+
+# Ninja
+.ninja_deps
+.ninja_log
+
+# ==========================================
+# ARCHIVOS TEMPORALES Y DE RESPALDO
+# ==========================================
+
+# Temporales generales
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.#*
+#*#
+
+# Respaldos
+*.bak
+*.backup
+*.orig
+*.rej
+*.old
+*.save
+*.sav
+
+# ==========================================
+# ARCHIVOS DE DOCUMENTACIÓN GENERADA
+# ==========================================
+
+# Doxygen
+docs/
+html/
+latex/
+man/
+
+# Sphinx
+_build/
+_static/
+_templates/
+
+# ==========================================
+# ARCHIVOS DE PRUEBAS Y COBERTURA
+# ==========================================
+
+# GCOV
+*.gcda
+*.gcno
+*.gcov
+
+# LCOV
+coverage.info
+lcov.info
+*.lcov
+
+# gcovr
+coverage.xml
+coverage.html
+coverage.json
+
+# ==========================================
+# ARCHIVOS ESPECÍFICOS DEL PROYECTO
+# ==========================================
+
+# Archivos de prueba que no deben subir
+test_output/
+test_results/
+*.test
+*.test_result
+
+# Archivos de entrada/salida de pruebas
+*.in
+*.out
+*.expected
+*.actual
+*.diff
+
+# Archivos de log
+*.log
+logs/
+
+# ==========================================
+# ARCHIVOS DEL SISTEMA OPERATIVO
+# ==========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.nfs*
+.directory
+.Trash-*
+
+# ==========================================
+# ARCHIVOS DE DEPENDENCIAS Y PAQUETES
+# ==========================================
+
+# Vcpkg
+vcpkg_installed/
+
+# Conan
+conan.lock
+conanbuildinfo.*
+conaninfo.txt
+graph_info.json
+
+# ==========================================
+# ARCHIVOS DE CONFIGURACIÓN Y ENTORNO
+# ==========================================
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Configuración de editores
+*.editorconfig
+*.clang-format
+*.clang-tidy
+
+# ==========================================
+# ARCHIVOS DE SEGURIDAD Y CLAVES
+# ==========================================
+
+# Nunca subir claves privadas
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+
+# ==========================================
+# ARCHIVOS DE BASES DE DATOS (si aplica)
+# ==========================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# ==========================================
+# EXCEPCIONES - ARCHIVOS QUE SÍ DEBEN SUBIRSE
+# ==========================================
+
+# Archivos de configuración de build importantes
+!Makefile
+!makefile
+!CMakeLists.txt
+!configure.ac
+!configure.in
+
+# Archivos de documentación
+!README*
+!LICENSE*
+!CHANGELOG*
+!AUTHORS*
+!CONTRIBUTING*
+
+# Archivos de configuración de CI/CD
+!.github/
+!.gitlab-ci.yml
+!.travis.yml
+!appveyor.yml
+
+# Archivos de configuración de editores (si son estándar)
+!.editorconfig
+!.clang-format
+!.clang-tidy
+
+# Archivos de prueba (código fuente)
+!test*.c
+!*test*.c
+!*_test.c
+
+# Archivos de ejemplo
+!example*.c
+!*example*.c
+!examples/*.c
+
+# ==========================================
+# NOTAS FINALES
+# ==========================================
+
+# Este gitignore está optimizado para:
+# - Proyectos educativos de C/C++
+# - Múltiples plataformas (Windows, macOS, Linux)
+# - Múltiples herramientas de construcción
+# - Desarrollo con IDEs modernos
+# - Trabajo en equipo y CI/CD
+
+# Si necesitas ignorar algo específico de tu proyecto,
+# agrégalo al final de este archivo o crea un .gitignore local

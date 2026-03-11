@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>MODULARIZE — Módulo C como librería</title>
+  <style>
+    body {
+      font-family: 'Courier New', monospace;
+      background: #0f0f23;
+      color: #cccccc;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    h1 { color: #00d4ff; }
+    #output {
+      background: #1a1a2e;
+      border: 1px solid #333;
+      border-radius: 8px;
+      padding: 16px;
+      white-space: pre;
+      font-size: 14px;
+      line-height: 1.6;
+      min-height: 200px;
+    }
+    .status { color: #888; font-size: 12px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h1>MODULARIZE: C como librería JS</h1>
+  <p>El módulo C se carga como factory function:</p>
+  <div id="output">Cargando módulo...</div>
+  <div class="status" id="status"></div>
+
+  <script src="13_lib.js"></script>
+  <script>
+    const out = document.getElementById('output');
+    const status = document.getElementById('status');
+
+    function log(text) {
+      out.textContent += text + '\n';
+    }
+
+    createMathLib({
+      print: function(text) { log(text); }
+    }).then(function(Module) {
+      out.textContent = '';  // Limpiar "Cargando..."
+
+      log('=== Módulo cargado con MODULARIZE ===\n');
+
+      // Usar funciones exportadas
+      log('sumar(3, 7) = ' + Module._sumar(3, 7));
+      log('seno(π/6) = ' + Module._seno(Math.PI / 6).toFixed(6));
+      log('coseno(π/3) = ' + Module._coseno(Math.PI / 3).toFixed(6));
+      log('raiz(144) = ' + Module._raiz(144));
+      log('distancia(0,0,3,4) = ' + Module._distancia(0, 0, 3, 4));
+      log('');
+
+      log('Primos hasta 50:');
+      let primos = [];
+      for (let i = 2; i <= 50; i++) {
+        if (Module._es_primo(i)) primos.push(i);
+      }
+      log('  ' + primos.join(', '));
+
+      status.textContent = 'Módulo listo. Puedes usar Module en la consola (F12).';
+
+      // Exponer globalmente para la consola
+      window.Module = Module;
+    });
+  </script>
+</body>
+</html>
